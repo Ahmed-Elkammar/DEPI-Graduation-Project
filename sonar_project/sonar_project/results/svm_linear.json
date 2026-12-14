@@ -1,0 +1,24 @@
+{
+  "model": "SVM (linear)",
+  "key": "svm_linear",
+  "split": "test_size=0.1, stratified, random_state=1",
+  "n_train": 187,
+  "n_test": 21,
+  "train_acc": 0.9358288770053476,
+  "test_acc": 0.7619047619047619,
+  "confusion_matrix_rows_actual_MR_cols_pred_MR": [
+    [
+      9,
+      2
+    ],
+    [
+      3,
+      7
+    ]
+  ],
+  "mines_missed": 2,
+  "rocks_flagged_as_mine": 3,
+  "train_time_s": 0.004343719000019064,
+  "predict_time_ms": 0.2659670000184633,
+  "extra": {}
+}

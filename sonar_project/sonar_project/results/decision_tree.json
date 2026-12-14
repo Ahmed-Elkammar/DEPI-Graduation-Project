@@ -1,0 +1,31 @@
+{
+  "model": "Decision Tree",
+  "key": "decision_tree",
+  "split": "test_size=0.1, stratified, random_state=1",
+  "n_train": 187,
+  "n_test": 21,
+  "train_acc": 0.8449197860962567,
+  "test_acc": 0.6666666666666666,
+  "confusion_matrix_rows_actual_MR_cols_pred_MR": [
+    [
+      6,
+      5
+    ],
+    [
+      2,
+      8
+    ]
+  ],
+  "mines_missed": 5,
+  "rocks_flagged_as_mine": 2,
+  "train_time_s": 1.52903450499997,
+  "predict_time_ms": 1.5914179999754197,
+  "extra": {
+    "best_params": {
+      "max_depth": 3,
+      "min_samples_leaf": 10,
+      "min_samples_split": 2
+    },
+    "cv5_mean_accuracy": 0.7030197444831592
+  }
+}

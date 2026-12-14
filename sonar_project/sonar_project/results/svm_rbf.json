@@ -1,0 +1,24 @@
+{
+  "model": "SVM (RBF)",
+  "key": "svm_rbf",
+  "split": "test_size=0.1, stratified, random_state=1",
+  "n_train": 187,
+  "n_test": 21,
+  "train_acc": 0.9786096256684492,
+  "test_acc": 0.8571428571428571,
+  "confusion_matrix_rows_actual_MR_cols_pred_MR": [
+    [
+      10,
+      1
+    ],
+    [
+      2,
+      8
+    ]
+  ],
+  "mines_missed": 1,
+  "rocks_flagged_as_mine": 2,
+  "train_time_s": 0.0034553710000295723,
+  "predict_time_ms": 0.3269440000508439,
+  "extra": {}
+}

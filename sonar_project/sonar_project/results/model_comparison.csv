@@ -1,0 +1,7 @@
+Model,Test samples,Train acc %,Test acc %,Gap (pts),95% CI test acc %,Mines missed,Rocks flagged,Train time (s),Predict (ms)
+Logistic Regression,21,83.42,76.19,7.23,55-89,2,3,0.006,0.47
+SVM (linear),21,93.58,76.19,17.39,55-89,2,3,0.0043,0.27
+SVM (RBF),21,97.86,85.71,12.15,65-95,1,2,0.0035,0.33
+KNN,21,89.84,90.48,-0.64,71-97,0,2,0.0011,0.6
+Decision Tree,21,84.49,66.67,17.83,45-83,5,2,1.529,1.59
+ANN,42,100.0,85.71,14.29,72-93,2,4,13.714,55.29

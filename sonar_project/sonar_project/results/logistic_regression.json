@@ -1,0 +1,24 @@
+{
+  "model": "Logistic Regression",
+  "key": "logistic_regression",
+  "split": "test_size=0.1, stratified, random_state=1",
+  "n_train": 187,
+  "n_test": 21,
+  "train_acc": 0.8342245989304813,
+  "test_acc": 0.7619047619047619,
+  "confusion_matrix_rows_actual_MR_cols_pred_MR": [
+    [
+      9,
+      2
+    ],
+    [
+      3,
+      7
+    ]
+  ],
+  "mines_missed": 2,
+  "rocks_flagged_as_mine": 3,
+  "train_time_s": 0.005979518000003736,
+  "predict_time_ms": 0.4702269999938835,
+  "extra": {}
+}

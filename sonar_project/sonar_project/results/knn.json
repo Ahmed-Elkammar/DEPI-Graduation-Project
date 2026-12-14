@@ -1,0 +1,24 @@
+{
+  "model": "KNN",
+  "key": "knn",
+  "split": "test_size=0.1, stratified, random_state=1",
+  "n_train": 187,
+  "n_test": 21,
+  "train_acc": 0.8983957219251337,
+  "test_acc": 0.9047619047619048,
+  "confusion_matrix_rows_actual_MR_cols_pred_MR": [
+    [
+      11,
+      0
+    ],
+    [
+      2,
+      8
+    ]
+  ],
+  "mines_missed": 0,
+  "rocks_flagged_as_mine": 2,
+  "train_time_s": 0.0010799279999673672,
+  "predict_time_ms": 0.5984009999906448,
+  "extra": {}
+}
